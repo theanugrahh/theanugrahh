@@ -7,7 +7,7 @@
     "to": "2026-11-29"
   },
   "stats": {
-    "total_contributions": 60,
+    "total_contributions": 67,
     "current_streak": 1,
     "longest_streak": 3,
     "active_days": 13,
@@ -83,7 +83,7 @@
     {
       "key": "2026-11",
       "label": "NOV",
-      "count": 35
+      "count": 42
     }
   ],
   "days": [
@@ -2273,15 +2273,19 @@
     },
     {
       "date": "2026-11-29",
-      "count": 3,
+      "count": 10,
       "weekday": 0,
-      "level": 1
+      "level": 3
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "count": 5
+      "count": 4
+    },
+    {
+      "name": "TypeScript",
+      "count": 3
     },
     {
       "name": "JavaScript",
@@ -2289,10 +2293,6 @@
     },
     {
       "name": "PHP",
-      "count": 2
-    },
-    {
-      "name": "TypeScript",
       "count": 2
     },
     {
@@ -2304,13 +2304,13 @@
     {
       "name": "ripple",
       "description": "Interactive supply-chain resilience simulator for disruptions, recovery planning, and what-if analysis.",
-      "language": "Python",
-      "language_color": "#3572A5",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/theanugrahh/ripple",
       "updated": "2026-11-29",
-      "pushed_at": "2026-11-29T06:18:13Z",
+      "pushed_at": "2026-11-29T19:29:24Z",
       "is_fork": false
     },
     {
@@ -2321,8 +2321,8 @@
       "stars": 0,
       "forks": 0,
       "url": "https://github.com/theanugrahh/theanugrahh",
-      "updated": "2026-11-28",
-      "pushed_at": "2026-11-28T20:14:45Z",
+      "updated": "2026-11-29",
+      "pushed_at": "2026-11-29T07:38:35Z",
       "is_fork": false
     },
     {
